@@ -1,0 +1,186 @@
+*{
+    margin: 0px;
+    border: 0px;
+}
+body{
+    background-color: #ECCCD5;
+}
+.cabecalho{
+    background-color: #984D68;
+    padding: 30px;
+    position: relative; 
+    border-bottom: 3px solid #B96F87;
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;   
+    
+}
+.logo{
+     
+    width: 50px;
+}
+.logotit{
+    color: #ECCCD5;
+    font-size: 30px;
+}
+
+.logo2{
+    color: #984D68;
+    font-size: 50px;
+    text-align: center;
+    margin: 40px;
+    margin-right: 50px;
+}
+.tit-apre{
+    margin-left: 30px;
+    color: #6e0c47;
+    margin-top: 40px;
+    font-size: 40px;
+}
+.paragrafo{
+    margin-left: 30px;
+    margin-top: 20px;
+    color: #984D68;
+    font-size: 25px;
+}
+.paragrafo2{
+    margin-left: 30px;
+    margin-top: 20px;
+    color: #984D68;
+    font-size: 15px;
+   
+}
+.descricao1{
+    justify-content: space-between;
+    display: flex;
+}
+.apresentacao{
+    display: flex ;
+     column-gap: column;   
+   
+}
+
+.comeco2{
+    background-color: #B96F87;
+    margin: 30px;
+    padding: 30px; 
+    border-radius: 50%;
+    position: relative;
+    justify-content: space-between;
+} 
+.imagem-inicio{
+    width: 290px;
+    height: auto;
+    margin: 4%;
+
+}
+.h5{
+    color: #6e0c47;
+    font-size: 15px;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+/* .produtos{
+    /* column-gap: column;
+    background-color: #B96F87;
+    border-radius: 5px;
+    overflow: hidden;
+    /* box-shadow: 0 4px 12px #340135; */
+    /* display: flex;
+    flex-direction: column;  
+} */ 
+.creme{
+     width:240px ;
+    height: auto;
+    
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px; 
+    column-gap: column;
+    background-color: #B96F87;
+    border-radius: 5px;
+    overflow: hidden;
+    /* box-shadow: 0 4px 12px #340135; */
+    display: flex;
+   
+}
+.comeco3{
+    background-color: #B96F87;
+    margin: 30px;
+    padding: 30px; 
+    border-radius: 10px;
+    position: relative;
+    justify-content: space-between;
+    width: 300px;
+    height: 500px;
+    overflow: hidden;
+} 
+.rodape{
+    background-color: #984D68;
+    padding: 30px;
+    color: #B96F87;
+    text-align: center;
+    font-size: 15px;   
+}
+.principal{
+    height: auto;
+    flex-direction: column;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); 
+    gap: 10px;
+    display: grid; 
+   
+}
+.grade{
+    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    display: grid;
+}
+.area-inscricao{
+    display: flex;
+    gap: 30px;
+    align-items: center; 
+}
+.coluna-form{
+    min-width: 500px;
+    background-color: #6e0c47;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #B96F87;
+    margin-left:30% ;
+    margin-bottom: 40px;
+}
+.coluna-form label{
+    font-size: 14px;
+    font-weight: bold;
+    color: #ECCCD5;
+}
+.coluna-form input[type="text"],
+.coluna-form input[type="password"],
+.coluna-form input[type="email"] {
+    width: 50%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: #ECCCD5;
+    border-radius: 5px;
+    color: #ECCCD5;
+    font-size: 14px;
+}
+
+.btn-enviar,
+.btn-limpar{
+    background-color:#B96F87 ;
+    color: #ECCCD5;
+    padding: 15px;
+    font-size: 15px;
+    border-radius: 20px;
+    margin-bottom: 20px ;
+}
+
+.btn-enviar:hover,
+.btn-limpar:hover{
+    box-shadow: 0 10px 5px #6e0c47;
+    background-color: #ECCCD5;
+    color: #984D68;
+}

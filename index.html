@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière: Sua loja de cosméticos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <img src="assets/logo.png" alt="logo" class="logo">
+        <div class="logotit">Lumière</div>
+        <!-- <button class="btn-inf" href="login.html">Fique Informado</button> -->
+    </header>
+
+    <!-- Corpo Site -->
+
+    <div class="apresentacao">
+        <div>
+            <h1 class="tit-apre">Hidratação que dura o dia inteiro</h1>
+            <p class="paragrafo">Creme de rápida absorção, hidratação prolongada. <br>
+                Pele macia, sem aquela sensação de pele oleosa.
+            </p>
+
+            <p class="paragrafo2">Um creme corporal rosa,
+                macio e acetinado, que se espalha com facilidade <br>
+                e deixa a pele confortável e cuidada. <br>
+                Vem em um pote de vidro elegante,
+                com tampa branca e rótulo clássico, <br>
+                perfeito para a penteadeira ou para dar de presente. <br>
+                Como usar: aplique sobre a pele limpa e seca,
+                com movimentos suaves, até absorver.
+            <p>
+            <h5 class="h5">Sem parabenos - Não Testado em animais - Dermatologicamente Testado</h5>
+        </div>
+        <div class="comeco1">
+            <div class="comeco2"><img src="assets/creme_inicio.png" alt="creme1" class="imagem-inicio">
+            </div>
+        </div>
+    </div>
+
+    <main class="principal">
+        <section class="grade">
+        <article class="card">
+            <div class="produtos">
+
+            <div class="comeco3">
+                <img src="assets/creme_1_cat.png" alt="creme1" class="imagem-inicio">
+                <p>Uma combinação de sofisticação e elegância. O creme corporal Lumière Blue Collection apresenta uma
+                    embalagem azul-marinho com detalhes dourados, transmitindo luxo e personalidade. Sua proposta é
+                    proporcionar um toque especial à sua rotina de cuidados pessoais, tornando cada momento de
+                    autocuidado
+                    ainda mais elegante.</p>
+            </div>
+        </article>
+            <div class="comeco3">
+                <img src="assets/creme_2_cat.png" alt="creme2" class="imagem-inicio">
+                <p>Delicadeza e frescor em uma só embalagem. O creme corporal Lumière Green Collection combina um tom
+                    suave
+                    de verde-menta com um design minimalista e sofisticado. Inspirado na leveza e na tranquilidade, é
+                    uma
+                    escolha especial para transformar sua rotina de cuidados pessoais em um momento de bem-estar e
+                    elegância.</p>
+            </div>
+            <div class="comeco3">
+                <img src="assets/creme_3_cat.png" alt="creme3" class="imagem-inicio">
+                <p>Uma experiência de cuidado e renovação para a sua pele. O Lumière Cabernet Body Scrub apresenta uma
+                    textura esfoliante com partículas inspiradas na uva Cabernet e uma embalagem em tom rosé-vinho, que
+                    transmite sofisticação e exclusividade. Ideal para complementar sua rotina de autocuidado,
+                    proporcionando um momento especial de cuidado e delicadeza.</p>
+            </div>
+
+            </div>
+        </section>
+    </main>
+
+    <div class="area-inscricao">
+        <form action="/processar-cadastro" method="post" class="coluna-form">
+
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required minlength="3"
+                maxlength="50"><br>
+
+            <label for="senha">Senha de acesso:</label>
+            <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required minlength="8"
+                maxlength="15"><br>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@dominio.com" required><br>
+
+            <button type="submit" class="btn-enviar"> Enviar</button><br>
+            <button type="reset" class="btn-limpar">Limpar tudo</button><br>
+        </form>
+    </div>
+
+    <footer class="rodape"> lumière: Sua loja de cosméticos© Desde 1998</footer>
+</body>
+
+</html>
